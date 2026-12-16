@@ -1,0 +1,109 @@
+
+> claude-stream-lab@1.0.0 test
+> node --experimental-strip-types --test test/*.test.ts
+
+TAP version 13
+# Subtest: stop reason end_turn -> complete
+ok 1 - stop reason end_turn -> complete
+  ---
+  duration_ms: 1.025682
+  type: 'test'
+  ...
+# Subtest: stop reason stop_sequence -> complete
+ok 2 - stop reason stop_sequence -> complete
+  ---
+  duration_ms: 0.232015
+  type: 'test'
+  ...
+# Subtest: stop reason max_tokens -> truncated
+ok 3 - stop reason max_tokens -> truncated
+  ---
+  duration_ms: 0.13484
+  type: 'test'
+  ...
+# Subtest: stop reason model_context_window_exceeded -> truncated
+ok 4 - stop reason model_context_window_exceeded -> truncated
+  ---
+  duration_ms: 0.246525
+  type: 'test'
+  ...
+# Subtest: stop reason pause_turn -> continue
+ok 5 - stop reason pause_turn -> continue
+  ---
+  duration_ms: 0.373915
+  type: 'test'
+  ...
+# Subtest: stop reason refusal -> refused
+ok 6 - stop reason refusal -> refused
+  ---
+  duration_ms: 0.142195
+  type: 'test'
+  ...
+# Subtest: stop reason something_new -> unknown
+ok 7 - stop reason something_new -> unknown
+  ---
+  duration_ms: 0.155896
+  type: 'test'
+  ...
+# Subtest: stop reason tool_use -> run_tools with parsed input
+ok 8 - stop reason tool_use -> run_tools with parsed input
+  ---
+  duration_ms: 1.913769
+  type: 'test'
+  ...
+# Subtest: stop_sequence value is returned
+ok 9 - stop_sequence value is returned
+  ---
+  duration_ms: 0.343925
+  type: 'test'
+  ...
+# Subtest: cut-off stream throws a retryable error
+ok 10 - cut-off stream throws a retryable error
+  ---
+  duration_ms: 0.883604
+  type: 'test'
+  ...
+# Subtest: retries 429 and 529, then succeeds with growing delays
+ok 11 - retries 429 and 529, then succeeds with growing delays
+  ---
+  duration_ms: 0.644329
+  type: 'test'
+  ...
+# Subtest: retries an error event inside the stream without duplicating text
+ok 12 - retries an error event inside the stream without duplicating text
+  ---
+  duration_ms: 0.168069
+  type: 'test'
+  ...
+# Subtest: honours retry-after
+ok 13 - honours retry-after
+  ---
+  duration_ms: 0.335694
+  type: 'test'
+  ...
+# Subtest: does not retry 400
+ok 14 - does not retry 400
+  ---
+  duration_ms: 0.250123
+  type: 'test'
+  ...
+# Subtest: gives up after 3 retries
+ok 15 - gives up after 3 retries
+  ---
+  duration_ms: 0.26322
+  type: 'test'
+  ...
+1..15
+# tests 15
+# suites 0
+# pass 15
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 156.070851
+npm notice
+npm notice New major version of npm available! 10.9.9 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
